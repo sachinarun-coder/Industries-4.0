@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An interactive overview of Industry 4.0 technologies and a practical smart-manufacturing transformation proposal for a workshop lathe.">
+  <title>Industry 4.0 | From Workshop to Smart Manufacturing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Industry 4.0 home">
+      <span class="brand-mark" aria-hidden="true">I<span>4</span></span>
+      <span>INDUSTRY <strong>4.0</strong></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+      <span></span><span></span>
+    </button>
+    <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+      <a href="#evolution">Evolution</a>
+      <a href="#technologies">Technologies</a>
+      <a href="#case-study">Case study</a>
+      <a href="#lathe">Lathe proposal</a>
+      <a class="nav-cta" href="#roadmap">View roadmap <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-grid"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="eyebrow-line"></span> OET413A · INDUSTRY 4.0 TECHNOLOGIES</p>
+        <h1>From the shop floor<br>to the <span>smart factory.</span></h1>
+        <p class="hero-copy">A practical guide to the technologies shaping modern industry—and a measured, monitoring-first path to bring a workshop lathe into the connected era.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#evolution">Explore the assignment <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="#lathe">See the lathe proposal <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-footnote"><span class="pulse-dot"></span> Technology overview · Case study · Transformation proposal</div>
+      </div>
+      <div class="hero-visual" aria-label="Illustration of connected industrial equipment">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit orbit-three"></div>
+        <div class="machine">
+          <div class="machine-top"></div><div class="machine-body"></div>
+          <div class="machine-window"><span></span><i></i></div>
+          <div class="machine-base"></div><div class="machine-foot"></div>
+          <div class="machine-display"><b></b><b></b><b></b></div>
+        </div>
+        <div class="node node-iot"><span class="node-icon">⌁</span><span>IIoT<br><b>CONNECTED</b></span></div>
+        <div class="node node-data"><span class="node-icon">◫</span><span>DATA<br><b>IN MOTION</b></span></div>
+        <div class="node node-ai"><span class="node-icon">✳</span><span>AI<br><b>INSIGHTS</b></span></div>
+        <div class="signal signal-a"></div><div class="signal signal-b"></div><div class="signal signal-c"></div>
+        <span class="visual-caption">THE CONNECTED SHOP FLOOR <span>01 / 04</span></span>
+      </div>
+      <div class="hero-bottom">
+        <span>RAMAIAH UNIVERSITY OF APPLIED SCIENCES</span>
+        <span>ENGINEERING A MORE INTELLIGENT INDUSTRY <b>↘</b></span>
+      </div>
+    </section>
+
+    <section class="intro section-pad">
+      <div class="section-kicker">01 — THE BIG PICTURE</div>
+      <div class="intro-content">
+        <h2>Industry 4.0 is not one machine.<br><span>It’s a connected system.</span></h2>
+        <p>It brings physical production together with digital technologies. Machines, people, and systems can share timely information—helping teams understand operations, make better decisions, and improve processes.</p>
+      </div>
+      <div class="intro-stat"><span class="stat-symbol">↗</span><span>CONNECT<br><b>THEN OPTIMISE</b></span></div>
+    </section>
+
+    <section class="evolution section-pad" id="evolution">
+      <div class="section-heading">
+        <div>
+          <div class="section-kicker">02 — A BRIEF HISTORY</div>
+          <h2>Four revolutions.<br><span>One evolving factory.</span></h2>
+        </div>
+        <p>Each industrial revolution changed how goods are made. Industry 4.0 builds on the previous eras by connecting physical processes to digital intelligence.</p>
+      </div>
+      <div class="timeline" role="list" aria-label="Industrial revolutions">
+        <article class="era-card" role="listitem">
+          <div class="era-number">1.0</div><div class="era-icon" aria-hidden="true">⚙</div>
+          <p class="era-period">LATE 18TH CENTURY</p><h3>Mechanisation</h3>
+          <p>Water and steam power mechanise work once done by hand.</p>
+          <div class="era-tag">STEAM POWER</div>
+        </article>
+        <article class="era-card" role="listitem">
+          <div class="era-number">2.0</div><div class="era-icon" aria-hidden="true">ϟ</div>
+          <p class="era-period">LATE 19TH CENTURY</p><h3>Mass production</h3>
+          <p>Electricity and assembly lines enable large-scale production.</p>
+          <div class="era-tag">ELECTRIFICATION</div>
+        </article>
+        <article class="era-card" role="listitem">
+          <div class="era-number">3.0</div><div class="era-icon" aria-hidden="true">⌘</div>
+          <p class="era-period">MID 20TH CENTURY</p><h3>Automation</h3>
+          <p>Electronics, computers, and control systems automate processes.</p>
+          <div class="era-tag">DIGITAL CONTROL</div>
+        </article>
+        <article class="era-card era-current" role="listitem">
+          <div class="era-number">4.0</div><div class="era-icon" aria-hidden="true">✳</div>
+          <p class="era-period">TODAY</p><h3>Connected industry</h3>
+          <p>Cyber-physical systems, data, and intelligent services work together.</p>
+          <div class="era-tag">INTELLIGENT NETWORKS</div>
+        </article>
+      </div>
+      <div class="timeline-line" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+    </section>
+
+    <section class="technology section-pad" id="technologies">
+      <div class="section-heading">
+        <div>
+          <div class="section-kicker">03 — THE TECHNOLOGY STACK</div>
+          <h2>From machine signals<br><span>to useful decisions.</span></h2>
+        </div>
+        <p>Industry 4.0 technologies are most valuable when they work as a system: sensing creates data, connectivity moves it, and analytics helps people act.</p>
+      </div>
+      <div class="tech-layout">
+        <div class="tech-tabs" role="tablist" aria-label="Explore Industry 4.0 technologies">
+          <button class="tech-tab is-active" id="tab-cps" role="tab" aria-selected="true" aria-controls="panel-cps" type="button" data-panel="cps"><span>01</span> Cyber-physical systems <b>↗</b></button>
+          <button class="tech-tab" id="tab-iot" role="tab" aria-selected="false" aria-controls="panel-iot" type="button" data-panel="iot"><span>02</span> IoT &amp; IIoT <b>↗</b></button>
+          <button class="tech-tab" id="tab-ai" role="tab" aria-selected="false" aria-controls="panel-ai" type="button" data-panel="ai"><span>03</span> AI &amp; machine learning <b>↗</b></button>
+          <button class="tech-tab" id="tab-data" role="tab" aria-selected="false" aria-controls="panel-data" type="button" data-panel="data"><span>04</span> Big data, cloud &amp; edge <b>↗</b></button>
+        </div>
+        <div class="tech-panel-wrap">
+          <article class="tech-panel is-active" id="panel-cps" role="tabpanel" aria-labelledby="tab-cps">
+            <div class="panel-top"><span class="panel-index">01 / CPS</span><span class="panel-symbol">◉</span></div>
+            <h3>Physical process.<br><span>Digital intelligence.</span></h3>
+            <p>A cyber-physical system links computational elements with the physical world. Sensors observe a process; software interprets information and can coordinate a response.</p>
+            <div class="panel-flow"><span>PHYSICAL ASSET</span><i>→</i><span>SENSING + CONTROL</span><i>→</i><span>DIGITAL MODEL</span></div>
+            <p class="panel-note">In manufacturing, this connection can support visibility, coordination, and controlled automation.</p>
+          </article>
+          <article class="tech-panel" id="panel-iot" role="tabpanel" aria-labelledby="tab-iot" hidden>
+            <div class="panel-top"><span class="panel-index">02 / IoT + IIoT</span><span class="panel-symbol">⌁</span></div>
+            <h3>Give equipment<br><span>a way to communicate.</span></h3>
+            <p>The Internet of Things connects physical objects to networks and services. The Industrial Internet of Things applies this idea to industrial assets, processes, and environments.</p>
+            <div class="panel-flow"><span>SENSORS</span><i>→</i><span>NETWORK</span><i>→</i><span>OPERATIONS</span></div>
+            <p class="panel-note">Industrial deployments need reliable connectivity, clear data ownership, and security designed in from the start.</p>
+          </article>
+          <article class="tech-panel" id="panel-ai" role="tabpanel" aria-labelledby="tab-ai" hidden>
+            <div class="panel-top"><span class="panel-index">03 / AI + ML</span><span class="panel-symbol">✳</span></div>
+            <h3>Turn patterns<br><span>into informed action.</span></h3>
+            <p>AI describes systems performing tasks associated with human intelligence. Machine learning is a family of methods that learns patterns from data to make predictions or classifications.</p>
+            <div class="panel-flow"><span>QUALITY DATA</span><i>→</i><span>MODEL</span><i>→</i><span>HUMAN REVIEW</span></div>
+            <p class="panel-note">Models are only as useful as their data, validation, and fit with the decisions people need to make.</p>
+          </article>
+          <article class="tech-panel" id="panel-data" role="tabpanel" aria-labelledby="tab-data" hidden>
+            <div class="panel-top"><span class="panel-index">04 / DATA INFRASTRUCTURE</span><span class="panel-symbol">◫</span></div>
+            <h3>Process close.<br><span>Learn at scale.</span></h3>
+            <p>Big data refers to datasets whose scale, speed, or variety calls for appropriate tools. Edge computing processes information near its source; cloud computing offers remote, scalable storage and services.</p>
+            <div class="panel-flow"><span>EDGE: FAST RESPONSE</span><i>↔</i><span>CLOUD: SCALE + HISTORY</span></div>
+            <p class="panel-note">A hybrid approach can keep time-sensitive processing local while sharing selected data for longer-term analysis.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-study section-pad" id="case-study">
+      <div class="case-visual">
+        <div class="case-orbit"></div><div class="case-orbit case-orbit-inner"></div>
+        <div class="case-chip chip-one"><span>◫</span> DIGITAL<br>WORKFLOW</div>
+        <div class="case-chip chip-two"><span>⌁</span> CONNECTED<br>PRODUCTION</div>
+        <div class="case-chip chip-three"><span>✳</span> DATA-DRIVEN<br>IMPROVEMENT</div>
+        <div class="case-center"><span class="case-center-icon">✳</span><b>AMBERG</b><small>SMART FACTORY</small></div>
+      </div>
+      <div class="case-copy">
+        <div class="section-kicker">04 — INDUSTRY IN PRACTICE</div>
+        <p class="case-label">DOCUMENTED CASE STUDY</p>
+        <h2>Siemens Electronics<br><span>Works Amberg.</span></h2>
+        <p>The Siemens Electronics Works Amberg (EWA) is a widely cited example of digitalised manufacturing. Its production environment connects product data, automation, and manufacturing processes to support traceability and continuous improvement.</p>
+        <p class="case-caution">The case demonstrates how connected production can be organised at scale. Its outcomes depend on the factory’s specific processes, technology, and operating context.</p>
+        <a class="text-link" href="#lathe">Translate the principles to a workshop <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section class="lathe section-pad" id="lathe">
+      <div class="section-heading">
+        <div>
+          <div class="section-kicker">05 — PART B: READINESS &amp; TRANSFORMATION</div>
+          <h2>Start with the lathe.<br><span>Build from evidence.</span></h2>
+        </div>
+        <p>A practical proposal for a workshop lathe: understand the current process, add non-invasive monitoring, and use evidence to decide what to improve next.</p>
+      </div>
+      <div class="evidence-banner">
+        <span class="evidence-icon">!</span>
+        <div><strong>Evidence note</strong><p>No primary workshop observations or measured KPI baselines were supplied. Lathe conditions and example measures must be treated as illustrative until verified on site.</p></div>
+        <span class="evidence-tag">VERIFY BEFORE USE</span>
+      </div>
+      <div class="lathe-grid">
+        <article class="lathe-card process-card">
+          <div class="card-heading"><span class="card-num">01</span><span class="card-icon">↗</span></div>
+          <h3>Map the process</h3>
+          <p>Document how work currently moves through the lathe operation before proposing automation.</p>
+          <ol class="process-list">
+            <li><span>01</span>Job &amp; material preparation</li>
+            <li><span>02</span>Setup, tooling &amp; clamping</li>
+            <li><span>03</span>Machining &amp; operator checks</li>
+            <li><span>04</span>Inspection, recording &amp; handoff</li>
+          </ol>
+          <p class="small-note">Confirm actual steps, wait states, rework, and safety procedures with operators.</p>
+        </article>
+        <article class="lathe-card sensors-card">
+          <div class="card-heading"><span class="card-num">02</span><span class="card-icon">⌁</span></div>
+          <h3>Observe, don't interfere</h3>
+          <p>Begin with non-invasive sensing and a read-only monitoring approach.</p>
+          <div class="sensor-list">
+            <span>Vibration</span><span>Temperature</span><span>Current draw</span><span>Machine state</span>
+          </div>
+          <p class="small-note">Sensor selection and installation require a site assessment. Never bypass guards, interlocks, or existing safety controls.</p>
+        </article>
+        <article class="lathe-card data-card">
+          <div class="card-heading"><span class="card-num">03</span><span class="card-icon">◫</span></div>
+          <h3>Build a secure data path</h3>
+          <p>Keep acquisition isolated and make data flow intentional.</p>
+          <div class="data-flow">
+            <div><b>01</b><span>Sensors</span></div><i>→</i><div><b>02</b><span>Edge gateway</span></div><i>→</i><div><b>03</b><span>Historian / cloud</span></div>
+          </div>
+          <p class="small-note">Use access controls, segmentation, secure updates, and an approved data-retention policy.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="principles section-pad">
+      <div class="principles-title">
+        <div class="section-kicker">06 — DESIGN FOR PEOPLE &amp; TRUST</div>
+        <h2>Smart means<br><span>responsible, too.</span></h2>
+        <p>Technology should help people do their work safely and effectively—not add complexity without a clear benefit.</p>
+      </div>
+      <div class="principle-list">
+        <article><span class="principle-index">A</span><div><h3>Interoperability</h3><p>Choose documented interfaces and consistent data formats so equipment and systems can exchange information.</p></div><span class="principle-arrow">↗</span></article>
+        <article><span class="principle-index">B</span><div><h3>Cybersecurity</h3><p>Segment networks, limit access, maintain devices, and plan for backup and incident response.</p></div><span class="principle-arrow">↗</span></article>
+        <article><span class="principle-index">C</span><div><h3>Human factors</h3><p>Involve operators, make alerts understandable, provide training, and keep people in control of decisions.</p></div><span class="principle-arrow">↗</span></article>
+        <article><span class="principle-index">D</span><div><h3>Safety first</h3><p>Monitoring is advisory. It must not replace machine guarding, interlocks, procedures, or qualified safety review.</p></div><span class="principle-arrow">↗</span></article>
+      </div>
+    </section>
+
+    <section class="kpis section-pad">
+      <div class="section-heading">
+        <div><div class="section-kicker">07 — MEASURE WHAT MATTERS</div><h2>Baseline first.<br><span>Targets after.</span></h2></div>
+        <p>Collect a representative baseline before setting improvement targets. Agree on definitions, collection windows, and data ownership with the people who use the measures.</p>
+      </div>
+      <div class="kpi-grid">
+        <article class="kpi-card"><span class="kpi-icon">◷</span><p>AVAILABILITY</p><h3>Downtime</h3><span>Duration and reason, consistently recorded</span></article>
+        <article class="kpi-card"><span class="kpi-icon">⌁</span><p>CONDITION</p><h3>Machine signals</h3><span>Vibration, temperature, current, and state</span></article>
+        <article class="kpi-card"><span class="kpi-icon">◎</span><p>QUALITY</p><h3>First-pass yield</h3><span>Accepted parts against a defined total</span></article>
+        <article class="kpi-card"><span class="kpi-icon">↗</span><p>FLOW</p><h3>Cycle &amp; waiting time</h3><span>Observed across a representative sample</span></article>
+      </div>
+      <div class="baseline-note"><span>!</span> No baseline values or numerical targets are claimed here. Establish them through documented measurement before evaluating impact.</div>
+    </section>
+
+    <section class="roadmap section-pad" id="roadmap">
+      <div class="roadmap-head">
+        <div><div class="section-kicker">08 — A PHASED ROLLOUT</div><h2>Prove value<br><span>before scaling.</span></h2></div>
+        <p>Move through small, reviewable steps. Each phase should have an owner, documented evidence, and a clear decision to continue, adjust, or stop.</p>
+      </div>
+      <div class="roadmap-steps">
+        <article class="road-step"><div class="step-top"><span>PHASE 01</span><span>01 / 04</span></div><div class="step-marker">01</div><h3>Understand</h3><p>Observe the process, consult operators, check safety and network constraints, and establish the baseline.</p><span class="step-outcome">OUTPUT <b>VERIFIED CURRENT STATE</b></span></article>
+        <article class="road-step"><div class="step-top"><span>PHASE 02</span><span>02 / 04</span></div><div class="step-marker">02</div><h3>Instrument</h3><p>Trial approved, non-invasive sensors and a secure, read-only data acquisition path.</p><span class="step-outcome">OUTPUT <b>TRUSTED SIGNALS</b></span></article>
+        <article class="road-step"><div class="step-top"><span>PHASE 03</span><span>03 / 04</span></div><div class="step-marker">03</div><h3>Learn</h3><p>Review data quality and operator feedback. Test simple visualisation and advisory insights.</p><span class="step-outcome">OUTPUT <b>VALIDATED USE CASE</b></span></article>
+        <article class="road-step"><div class="step-top"><span>PHASE 04</span><span>04 / 04</span></div><div class="step-marker">04</div><h3>Scale carefully</h3><p>Compare results to the baseline, address risks, and expand only when evidence supports it.</p><span class="step-outcome">OUTPUT <b>REVIEWED NEXT STEP</b></span></article>
+      </div>
+    </section>
+
+    <section class="closing section-pad">
+      <div class="closing-grid"></div>
+      <p class="eyebrow"><span class="eyebrow-line"></span> INDUSTRY 4.0 · OET413A</p>
+      <h2>Better decisions<br>start with <span>better visibility.</span></h2>
+      <p>Connect thoughtfully. Measure honestly. Keep people and safety at the centre.</p>
+      <a href="#top" class="button button-light">Back to the beginning <span aria-hidden="true">↑</span></a>
+      <div class="closing-mark" aria-hidden="true">I<span>4</span></div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#top"><span class="brand-mark">I<span>4</span></span><span>INDUSTRY <strong>4.0</strong></span></a>
+    <p>OET413A · Industry 4.0 Technologies<br>Ramaiah University of Applied Sciences</p>
+    <span class="footer-note">AN ASSIGNMENT OVERVIEW <b>·</b> BUILT FOR THE CONNECTED ERA</span>
+  </footer>
+</body>
+</html>
