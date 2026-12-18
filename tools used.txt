@@ -1,0 +1,75 @@
+HTML, CSS, and JavaScript are the three main technologies used to create websites. They are not all programming languages; each has a different role.
+
+## 1. HTML – HyperText Markup Language
+
+**HTML**
+
+(Markup Language)
+
+Used to create the **structure** of a website.
+
+Examples:
+
+- Headings
+- Paragraphs 
+- Images
+- Buttons
+- Tables
+- Forms
+
+## 2. CSS – Cascading Style Sheets
+
+**CSS**
+
+(Style Sheet Language)
+
+Used to design and decorate a website.
+
+Examples:
+
+- Colours
+- Backgrounds
+- Fonts
+- Layouts
+- Animations
+- Responsive design
+
+## 3. JavaScript (JS)
+
+**JavaScript**
+
+(Programming Language)
+
+Used to make a website interactive and functional.
+
+Examples:
+
+- Button clicks
+- Form validation
+- Calculations
+- Dynamic content
+- Fetching data from databases and APIs
+
+## Difference between HTML, CSS and JavaScript
+
+| Technology | Purpose       | Example              |
+| ---------- | ------------- | -------------------- |
+| HTML       | Structure     | Create a button      |
+| CSS        | Design        | Colour the button    |
+| JavaScript | Functionality | Make the button work |
+
+**Simple example:**
+
+Think of a car:
+
+- HTML = Car body structure
+- CSS = Car colour and design
+- JavaScript = Car functionality and controls
+
+**My recommendation:** Since you are learning web development, learn them in this order:
+
+1. HTML
+2. CSS
+3. JavaScript
+
+Together, these three technologies are the foundation of frontend web development.
